@@ -1,0 +1,1 @@
+Untuk membuat Form Login yang pertama harus kita lakukan yaitu mendownload CodeIgniter 4 dan jangan lupa buka xampp dan nyalakn mysql dan apache, Jika sudah mendownload CodeIgniter, install CodeIgniter tersebut lalu untuk melihat apakah sudah terinstall buka command prompt lalu masukkan perintah php spark serve.
