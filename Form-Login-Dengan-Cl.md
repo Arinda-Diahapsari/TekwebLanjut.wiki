@@ -19,5 +19,13 @@ outputnya akan seperti ini.
 
 ![image](https://user-images.githubusercontent.com/62322498/87139661-8c39c500-c2ca-11ea-8ce0-06c99e487ec1.png)
 ![image](https://user-images.githubusercontent.com/62322498/87139728-a07dc200-c2ca-11ea-958c-77530be6adbb.png)
+![image](https://user-images.githubusercontent.com/62322498/87152780-87800b80-c2e0-11ea-9637-711ebb8a2d3d.png)
+![image](https://user-images.githubusercontent.com/62322498/87152806-9797eb00-c2e0-11ea-93c6-87a2e955e27b.png)
+![image](https://user-images.githubusercontent.com/62322498/87152818-9c5c9f00-c2e0-11ea-8047-6539edb4d274.png)
+![image](https://user-images.githubusercontent.com/62322498/87152841-a1b9e980-c2e0-11ea-98ae-80921aa28c5f.png)
+![image](https://user-images.githubusercontent.com/62322498/87152853-a67e9d80-c2e0-11ea-999b-94416f3a54f3.png)
+
+![image](https://user-images.githubusercontent.com/62322498/87152869-ada5ab80-c2e0-11ea-91dd-29fbaf445f22.png)
+
 
 
