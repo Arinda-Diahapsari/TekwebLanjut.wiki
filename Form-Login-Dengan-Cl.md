@@ -27,5 +27,15 @@ outputnya akan seperti ini.
 
 ![image](https://user-images.githubusercontent.com/62322498/87152869-ada5ab80-c2e0-11ea-91dd-29fbaf445f22.png)
 
+Jika kita masukkan database alamat email dan password yang sudah kita buat maka ketika disubmit akan masuk kehalaman berikutnya seperti dibawah ini
+
+![image](https://user-images.githubusercontent.com/62322498/87153202-49cfb280-c2e1-11ea-9d48-9ab689a29160.png)
+![image](https://user-images.githubusercontent.com/62322498/87153332-813e5f00-c2e1-11ea-929e-5b626b3d62bd.png)
+
+Dan ketika di klik logout maka akan kembali ke halaman login
+
+![image](https://user-images.githubusercontent.com/62322498/87153388-974c1f80-c2e1-11ea-874d-3f15806abb1b.png)
+
+
 
 
